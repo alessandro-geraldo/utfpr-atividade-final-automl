@@ -1,0 +1,32 @@
+
+# Ambiente virtual
+.venv/
+
+# Python
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs
+*.log
+
+# Modelos treinados
+*.pkl
+
+# Arquivos compactados
+*.zip
+
+# Credenciais
+.env
+kaggle.json
+
+# Bases de dados
+data/raw/*.csv
+data/processed/*.csv
+
+# Registros detalhados de execucao
+resultados/metricas/*_execucao.txt
+resultados/metricas/analise_exploratoria.txt
+resultados/metricas/*_estatisticas.csv

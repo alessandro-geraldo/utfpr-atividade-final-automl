@@ -1,0 +1,97 @@
+Variavel raiz: Contract_Month-to-month
+Profundidade: 5
+
+|--- Contract_Month-to-month <= 0.50
+|   |--- MonthlyCharges <= 93.67
+|   |   |--- OnlineSecurity_No <= 0.50
+|   |   |   |--- Contract_Two year <= 0.50
+|   |   |   |   |--- MonthlyCharges <= 72.17
+|   |   |   |   |   |--- class: 0
+|   |   |   |   |--- MonthlyCharges >  72.17
+|   |   |   |   |   |--- class: 0
+|   |   |   |--- Contract_Two year >  0.50
+|   |   |   |   |--- OnlineBackup_No <= 0.50
+|   |   |   |   |   |--- class: 0
+|   |   |   |   |--- OnlineBackup_No >  0.50
+|   |   |   |   |   |--- class: 0
+|   |   |--- OnlineSecurity_No >  0.50
+|   |   |   |--- Contract_Two year <= 0.50
+|   |   |   |   |--- PaymentMethod_Mailed check <= 0.50
+|   |   |   |   |   |--- class: 0
+|   |   |   |   |--- PaymentMethod_Mailed check >  0.50
+|   |   |   |   |   |--- class: 0
+|   |   |   |--- Contract_Two year >  0.50
+|   |   |   |   |--- MonthlyCharges <= 54.47
+|   |   |   |   |   |--- class: 0
+|   |   |   |   |--- MonthlyCharges >  54.47
+|   |   |   |   |   |--- class: 0
+|   |--- MonthlyCharges >  93.67
+|   |   |--- Contract_One year <= 0.50
+|   |   |   |--- MonthlyCharges <= 94.00
+|   |   |   |   |--- tenure <= 63.50
+|   |   |   |   |   |--- class: 0
+|   |   |   |   |--- tenure >  63.50
+|   |   |   |   |   |--- class: 1
+|   |   |   |--- MonthlyCharges >  94.00
+|   |   |   |   |--- TotalCharges <= 7755.60
+|   |   |   |   |   |--- class: 0
+|   |   |   |   |--- TotalCharges >  7755.60
+|   |   |   |   |   |--- class: 0
+|   |   |--- Contract_One year >  0.50
+|   |   |   |--- TotalCharges <= 8072.88
+|   |   |   |   |--- tenure <= 70.50
+|   |   |   |   |   |--- class: 0
+|   |   |   |   |--- tenure >  70.50
+|   |   |   |   |   |--- class: 0
+|   |   |   |--- TotalCharges >  8072.88
+|   |   |   |   |--- tenure <= 71.50
+|   |   |   |   |   |--- class: 0
+|   |   |   |   |--- tenure >  71.50
+|   |   |   |   |   |--- class: 1
+|--- Contract_Month-to-month >  0.50
+|   |--- InternetService_Fiber optic <= 0.50
+|   |   |--- tenure <= 3.50
+|   |   |   |--- TechSupport_No <= 0.50
+|   |   |   |   |--- TotalCharges <= 21.00
+|   |   |   |   |   |--- class: 0
+|   |   |   |   |--- TotalCharges >  21.00
+|   |   |   |   |   |--- class: 0
+|   |   |   |--- TechSupport_No >  0.50
+|   |   |   |   |--- SeniorCitizen <= 0.50
+|   |   |   |   |   |--- class: 1
+|   |   |   |   |--- SeniorCitizen >  0.50
+|   |   |   |   |   |--- class: 1
+|   |   |--- tenure >  3.50
+|   |   |   |--- PaymentMethod_Electronic check <= 0.50
+|   |   |   |   |--- OnlineSecurity_No <= 0.50
+|   |   |   |   |   |--- class: 0
+|   |   |   |   |--- OnlineSecurity_No >  0.50
+|   |   |   |   |   |--- class: 0
+|   |   |   |--- PaymentMethod_Electronic check >  0.50
+|   |   |   |   |--- OnlineBackup_No <= 0.50
+|   |   |   |   |   |--- class: 0
+|   |   |   |   |--- OnlineBackup_No >  0.50
+|   |   |   |   |   |--- class: 0
+|   |--- InternetService_Fiber optic >  0.50
+|   |   |--- tenure <= 13.50
+|   |   |   |--- TotalCharges <= 120.00
+|   |   |   |   |--- TechSupport_No <= 0.50
+|   |   |   |   |   |--- class: 0
+|   |   |   |   |--- TechSupport_No >  0.50
+|   |   |   |   |   |--- class: 1
+|   |   |   |--- TotalCharges >  120.00
+|   |   |   |   |--- MonthlyCharges <= 78.20
+|   |   |   |   |   |--- class: 1
+|   |   |   |   |--- MonthlyCharges >  78.20
+|   |   |   |   |   |--- class: 1
+|   |   |--- tenure >  13.50
+|   |   |   |--- PaymentMethod_Electronic check <= 0.50
+|   |   |   |   |--- tenure <= 51.50
+|   |   |   |   |   |--- class: 0
+|   |   |   |   |--- tenure >  51.50
+|   |   |   |   |   |--- class: 0
+|   |   |   |--- PaymentMethod_Electronic check >  0.50
+|   |   |   |   |--- TotalCharges <= 3078.40
+|   |   |   |   |   |--- class: 1
+|   |   |   |   |--- TotalCharges >  3078.40
+|   |   |   |   |   |--- class: 0
